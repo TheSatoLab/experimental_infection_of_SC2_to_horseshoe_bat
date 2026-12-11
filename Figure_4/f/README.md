@@ -1,4 +1,4 @@
-# Figure 4f and Supplementary Fig. 14: Differential expression of core mammalian ISGs
+# Figure 4f and Supplementary Fig. 14a: Differential expression of core mammalian ISGs
 
 This directory contains the R script and input files used to analyze and visualize changes in the expression of core mammalian interferon-stimulated genes (ISGs) in bats and hamsters.
 
@@ -18,12 +18,12 @@ Run `ISG_log2FC_script.R` from this directory in R.
 
 ## Output files
 
-The following output files were used to prepare Fig. 4f and Supplementary Fig. 14 in the manuscript.
+The following output files were used to prepare Fig. 4f and Supplementary Fig. 14a in the manuscript.
 
 | Panel | Description | Output file |
 |---|---|---|
 | Fig. 4f | Box plot of ISG log2 fold changes | `Boxplot_bat_vs_hamster_ISG_logFC_v2.pdf` |
-| Supplementary Fig. 14 | Heatmap of ISG log2 fold changes | `Heatmap_bat_vs_hamster_ISG_logFC.pdf` |
+| Supplementary Fig. 14a | Heatmap of ISG log2 fold changes | `Heatmap_bat_vs_hamster_ISG_logFC.pdf` |
 
 The underlying data are exported as `ISG_log2FC_source_data.txt`.
 
