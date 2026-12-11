@@ -14,7 +14,7 @@ RNA-seq data preprocessing was performed on the SHIROKANE supercomputer at the H
 
 | Software                | Version   | Purpose                            |
 | ----------------------- | --------- | ---------------------------------- |
-| fastp                   | v0.23.4   | Read trimming                      |
+| fastp                   | 0.23.4   | Read trimming                      |
 | STAR                    | 2.7.11a   | Genome indexing and read alignment |
 | featureCounts (Subread) | 2.0.6     | Gene-level read counting           |
 
